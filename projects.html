@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>publish_commands – Youssouf Merouani</title>
+<title>Projects – Youssouf Merouani</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -70,7 +70,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Youssouf Merouani">
+<meta property="og:title" content="Projects – Youssouf Merouani">
 <meta property="og:description" content="The personal website of Youssouf Merouani">
 <meta property="og:site_name" content="Youssouf Merouani">
 <meta property="og:locale" content="en_US">
@@ -104,6 +104,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link active" href="./projects.html" aria-current="page"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./talks.html"> 
 <span class="menu-text">Talks</span></a>
   </li>  
@@ -122,18 +126,60 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#french-patent-database" id="toc-french-patent-database" class="nav-link active" data-scroll-target="#french-patent-database">French Patent Database</a></li>
+  <li><a href="#french-inventor-database" id="toc-french-inventor-database" class="nav-link" data-scroll-target="#french-inventor-database">French Inventor Database</a></li>
+  <li><a href="#france-and-italy-technology-transfer-and-cross-border-inventors" id="toc-france-and-italy-technology-transfer-and-cross-border-inventors" class="nav-link" data-scroll-target="#france-and-italy-technology-transfer-and-cross-border-inventors">France and Italy: Technology Transfer and Cross-Border Inventors</a></li>
+  <li><a href="#sandhamn-context-map" id="toc-sandhamn-context-map" class="nav-link" data-scroll-target="#sandhamn-context-map">Sandhamn Context Map</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Projects</h1>
+</div>
 
 
 
+<div class="quarto-title-meta">
 
-<p>quarto render git add . git commit -m “Update network paper” git push quarto publish gh-pages</p>
+    
+  
+    
+  </div>
+  
 
 
+</header>
+
+
+<section id="french-patent-database" class="level3">
+<h3 class="anchored" data-anchor-id="french-patent-database">French Patent Database</h3>
+<p>I built a database of all French patents granted between 1791 and 1900, close to 390,000 patents, from the digitised registry of France’s national patent office (INPI) and the official gazette, the <em>Bulletin des Lois</em>. I cleaned the registry of missing records, wrong dates and inconsistent names, read the gazette with OCR and vision-language models, and extracted inventors’ first names from handwritten patent applications with object detection and two independent reading models. A classifier assigns each patent to INPI’s 1904 technology classes, with 92 percent accuracy at the main-class level. I have since extended the database to 1914. In partnership with INPI, the database will be published as an open dataset.</p>
+</section>
+<section id="french-inventor-database" class="level3">
+<h3 class="anchored" data-anchor-id="french-inventor-database">French Inventor Database</h3>
+<p>Patents name their inventors but give no identifier, so the same person appears under different spellings across many patents. I linked about 448,000 inventor records to the people behind them: about 233,000 distinct men and 4,165 distinct women. The pipeline compares more than 1.5 million candidate pairs in four stages: probabilistic scoring (Fellegi–Sunter), text similarity, a fine-tuned RoBERTa matcher and constraint-aware clustering. When in doubt, it splits rather than merges. I checked every cluster of women inventors by hand, and I linked inventors to birth, marriage and death records in genealogical databases to follow their lives beyond their patents.</p>
+</section>
+<section id="france-and-italy-technology-transfer-and-cross-border-inventors" class="level3">
+<h3 class="anchored" data-anchor-id="france-and-italy-technology-transfer-and-cross-border-inventors">France and Italy: Technology Transfer and Cross-Border Inventors</h3>
+<p>With Marco Martinez and Faustine Perrin, I study how technology moved between France and Italy before the First World War. In our paper <em>Technology Transfer and Innovation between Fin-de-Siècle France and Italy, 1860–1914</em> (revise and resubmit, <em>Scandinavian Economic History Review</em>), we harmonise the French and Italian patent classifications with transformer-based language models and follow both countries’ patenting across 98 technology sectors. Italian patenting became increasingly similar to French patenting, especially in transportation, machinery and electricity. The convergence was asymmetric but not one-directional: in several sectors, Italian patenting matched or preceded French activity in the early twentieth century. For this paper I extended the French patent database to 1914.</p>
+<p>We are now linking the inventors who patented in both countries, to study cross-border patenting through the people behind it. A link never rests on a name alone.</p>
+</section>
+<section id="sandhamn-context-map" class="level3">
+<h3 class="anchored" data-anchor-id="sandhamn-context-map">Sandhamn Context Map</h3>
+<p>An interactive 3D map of Sandhamn, an island in the Stockholm archipelago, that I built for my guest lecture on entrepreneurship at Södertörn University. Each layer shows one part of the island’s context, from winter ferries and the school to drinking water, planning rules, associations and tourism, and every card gives its source. Students use it to see the contexts of entrepreneurship on a real island and to ask which of them help or hold back a firm there. The map is in Swedish.</p>
+<p><a href="https://youssoufmerouani.com/sandhamn/">Open the map</a></p>
+
+
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
