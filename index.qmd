@@ -22,8 +22,8 @@ about:
       url: https://scholar.google.com/citations?user=N_GbtjsAAAAJ&hl
     - text: Academic CV
       url: "Youssouf_Merouani_shortCV.pdf"
-    - text: Data Science CV
-      url: "Youssouf_Merouani_CV_DataScience.pdf"
+    - text: Industry CV
+      url: "Youssouf_Merouani_industryCV.pdf"
 comments: false
 ---
 ::: {.column-page}
@@ -34,7 +34,7 @@ I'm a Wallander Postdoctoral Fellow in Economic History at Lund University, fund
 
 In my research I build large-scale patent and inventor microdata to explain the gender patenting gap, trace how collaboration reshapes inventors' careers, and measure the diffusion of ideas. I develop machine-learning pipelines to turn historical records, including handwritten ones, into data I can analyze.
 
-For more, see my [research](research/index.qmd), [talks](talks.qmd), [teaching](teaching.qmd), [dissertation](https://portal.research.lu.se/en/publications/pins-and-pistons-gender-and-patenting-during-the-french-industria/), [academic CV](Youssouf_Merouani_shortCV.pdf) and [data science CV](Youssouf_Merouani_CV_DataScience.pdf).
+For more, see my [research](research/index.qmd), [talks](talks.qmd), [teaching](teaching.qmd), [dissertation](https://portal.research.lu.se/en/publications/pins-and-pistons-gender-and-patenting-during-the-french-industria/), [academic CV](Youssouf_Merouani_shortCV.pdf) and [industry CV](Youssouf_Merouani_industryCV.pdf).
 
 <p></p>
 
