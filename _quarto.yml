@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - Youssouf_Merouani_shortCV.pdf
+    - Youssouf_Merouani_CV_DataScience.pdf
     - talks\midway_seminar.html
     - CNAME
 website:
