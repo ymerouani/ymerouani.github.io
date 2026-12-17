@@ -1,0 +1,23 @@
+---
+title: "Projects"
+---
+
+### French Patent Database
+
+I built a database of all French patents granted between 1791 and 1900, close to 390,000 patents, from the digitised registry of France's national patent office (INPI) and the official gazette, the *Bulletin des Lois*. I cleaned the registry of missing records, wrong dates and inconsistent names, read the gazette with OCR and vision-language models, and extracted inventors' first names from handwritten patent applications with object detection and two independent reading models. A classifier assigns each patent to INPI's 1904 technology classes, with 92 percent accuracy at the main-class level. I have since extended the database to 1914. In partnership with INPI, the database will be published as an open dataset.
+
+### French Inventor Database
+
+Patents name their inventors but give no identifier, so the same person appears under different spellings across many patents. I linked about 448,000 inventor records to the people behind them: about 233,000 distinct men and 4,165 distinct women. The pipeline compares more than 1.5 million candidate pairs in four stages: probabilistic scoring (Fellegi–Sunter), text similarity, a fine-tuned RoBERTa matcher and constraint-aware clustering. When in doubt, it splits rather than merges. I checked every cluster of women inventors by hand, and I linked inventors to birth, marriage and death records in genealogical databases to follow their lives beyond their patents.
+
+### France and Italy: Technology Transfer and Cross-Border Inventors
+
+With Marco Martinez and Faustine Perrin, I study how technology moved between France and Italy before the First World War. In our paper *Technology Transfer and Innovation between Fin-de-Siècle France and Italy, 1860–1914* (revise and resubmit, *Scandinavian Economic History Review*), we harmonise the French and Italian patent classifications with transformer-based language models and follow both countries' patenting across 98 technology sectors. Italian patenting became increasingly similar to French patenting, especially in transportation, machinery and electricity. The convergence was asymmetric but not one-directional: in several sectors, Italian patenting matched or preceded French activity in the early twentieth century. For this paper I extended the French patent database to 1914.
+
+We are now linking the inventors who patented in both countries, to study cross-border patenting through the people behind it. A link never rests on a name alone.
+
+### Sandhamn Context Map
+
+An interactive 3D map of Sandhamn, an island in the Stockholm archipelago, that I built for my guest lecture on entrepreneurship at Södertörn University. Each layer shows one part of the island's context, from winter ferries and the school to drinking water, planning rules, associations and tourism, and every card gives its source. Students use it to see the contexts of entrepreneurship on a real island and to ask which of them help or hold back a firm there. The map is in Swedish.
+
+[Open the map](https://youssoufmerouani.com/sandhamn/)

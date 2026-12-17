@@ -6,10 +6,7 @@ about:
   links:
     - text: LinkedIn
       icon: linkedin
-      url: "https://se.linkedin.com/in/youmer/sv"
-    - text: Twitter
-      icon: twitter
-      url: "https://twitter.com/Y_Merouani"
+      url: "https://www.linkedin.com/in/youmer/"
     - text: GitHub
       icon: github
       url: "https://github.com/ymerouani"

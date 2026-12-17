@@ -7,16 +7,25 @@ title: "Teaching"
 - **Institution**: Lund University
 - **Dates**: Fall 2026
 - **Course Level**: Undergraduate thesis
-- **Your Role**: Supervisor
+- **Role**: Supervisor
 - **Number of Students**: 8 (four thesis projects)
 - **Course Description**: I supervise four bachelor's thesis projects that use quantitative methods, advising the students on their research questions, methods and study design.
+
+### Economy and Society: Skill Training 2 - The Art of Writing and Reporting
+
+- **Institution**: LUSEM, Lund University
+- **Dates**: Fall 2026
+- **Course Level**: Undergraduate course, 7.5 credits
+- **Role**: Seminar Teacher
+- **Number of Students**: 25
+- **Course Description**: The course trains students in academic writing and reporting. I lead seminars for three seminar groups and give written and oral feedback on the students' assignments: summarising a paper, finding literature, writing a literature review and writing a popular science article.
 
 ### Thesis Examination
 
 - **Institution**: Lund University
 - **Dates**: Spring 2026
 - **Course Level**: Bachelor's and master's theses
-- **Your Role**: Examiner
+- **Role**: Examiner
 - **Course Description**: I examined two bachelor's theses at the School of Social Work and three master's theses in the Department of Economic History.
 
 ### Business and Society - A Dynamic Perspective
@@ -24,7 +33,7 @@ title: "Teaching"
 - **Institution**: LUSEM, Lund University
 - **Dates**: Fall 2023
 - **Course Level**: Undergraduate course, 7.5 credits
-- **Your Role**: Seminar Teacher
+- **Role**: Seminar Teacher
 - **Number of Students**: 40
 - **Course Description**: This course investigates the development and influence of corporations in capitalist societies, examining their origins, evolution, and impact on society through a historical lens from antiquity to the present. My teaching activity in this course involves providing feedback on students' presentations and demonstrating how they can further deepen their analysis in the future.
 
@@ -33,7 +42,7 @@ title: "Teaching"
 - **Institution**: LUSEM, Lund University
 - **Dates**: Spring 2023 - Spring 2024
 - **Course Level**: Undergraduate course, 7.5 credits
-- **Your Role**: Lecturer
+- **Role**: Lecturer
 - **Number of Students**: 40
 - **Course Description**: The course examines the development of Swedish labour policy in general during the post-war period. Particular attention is paid to the fundamental changes that have occurred from the 1970s onwards in the functioning of the labour market, the welfare system, and the economy as a whole. My module consists of three lectures and a seminar focusing on women in the labour market.
 
@@ -42,7 +51,7 @@ title: "Teaching"
 - **Institution**: LUSEM, Lund University
 - **Dates**: Spring 2023 - Spring 2024
 - **Course Level**: Undergraduate course, 15 credits
-- **Your Role**: Lecturer
+- **Role**: Lecturer
 - **Number of Students**: 40-70
 - **Slides**: [Lecture 1](teaching\EOSE11_lecture_1.html)
 - **Course Description**: The course aims to provide students with foundational knowledge in research design, methods, data collection, and implementation. The course is divided into three primary modules. My module consists of three lectures and a seminar on quantitative research in Economics and Economic History.
@@ -50,8 +59,10 @@ title: "Teaching"
 ### Entrepreneurship: Context, Actors and Process
 
 - **Institution**: Södertörn University
-- **Dates**: Fall 2020 - Fall 2025
+- **Dates**: Fall 2020 - Fall 2026
 - **Course Level**: Undergraduate course, 7.5 credits
-- **Your Role**: Guest Lecturer
+- **Role**: Guest Lecturer
 - **Number of Students**: 45-50
 - **Lecture Description**: This guest lecture is based on my master's thesis. I use the thesis as a foundation to explain what context is, and how context is important for entrepreneurial opportunities, challenges, processes, and activities. Finally, I teach the students concrete ways and tools to capture and measure different aspects of context.
+- **Teaching tool (2026)**: [Sandhamn context map](https://youssoufmerouani.com/sandhamn/), an interactive map of an island in the Stockholm archipelago that shows the contexts of entrepreneurship layer by layer, with a source for every card (in Swedish).
+- **Slides (2026)**: [Who will survive in Stockholm Archipelago? (PDF, in Swedish)](teaching/Who-will-survive-Stockholm-Archipelago-2026-Youssouf-Merouani.pdf)

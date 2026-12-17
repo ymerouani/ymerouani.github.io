@@ -20,6 +20,8 @@ website:
         text: Home
       - href: research
         text: Research
+      - href: projects.qmd
+        text: Projects
       - href: talks.html
         text: Talks
       - href: teaching.html

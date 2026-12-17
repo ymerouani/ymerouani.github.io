@@ -2,4 +2,4 @@
 /_site/
 
 **/*.quarto_ipynb
-publish_commands.md
+_publish_commands.md

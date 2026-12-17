@@ -4,6 +4,12 @@ title: "Talks"
 
 ### 2026
 
+**Who Invents for Whom? Evidence from 2.8 million scans of 19th-Century French Patents**
+Seminar, Presenter, UPHG seminar, Uppsala University, Sweden, November 24 2026.
+Co-author: [Faustine Perrin](https://faustine-perrin.com/)
+
+</br>
+
 **AI in IP research: Examples and learnings from a PhD in Economic History**
 Invited talk, Fourth Interdisciplinary IP Symposium, Marstrand, Sweden, August 21 2026.
 
@@ -45,6 +51,11 @@ Co-author, Co-organizer and lead presenter: [Faustine Perrin](https://faustine-p
 
 ### 2024
 
+**Innovation networks: Dynamics of invention during the French industrialization**
+Conference session, Presenter, DRUID24 Conference, Nice, France, June 14 2024.
+
+</br>
+
 **Tailoring ML Tools for Economic History Research: The case of HISCO.**
 Presenter, Workshop in Machine Learning, organized by Prof. Kerstin Enflo, Economic History Department, LUSEM, Lund University, January 23 2024.
 
@@ -61,7 +72,7 @@ Click here for the [slides](talks\midway_seminar.html)
 
 </br>
 
-**Gender and innovation networks during French industrualization**
+**Gender and innovation networks during French industrialization**
 Conference session, Presenter, European Historical Economics Society Conference, Vienna University of Economics and Business, Austria, September 2 2023.
 
 </br>
@@ -85,7 +96,7 @@ Co-author: [Faustine Perrin](https://faustine-perrin.com/)
 </br>
 
 **Women Inventors. An Exploration of French Patents, 1791–1900**
-Conference session, Presenter, World Economic History Paris, France,  July 27 2023.
+Conference session, Presenter, World Economic History Congress, Paris, France, July 27 2022.
 Co-author: [Faustine Perrin](https://faustine-perrin.com/)
 
 ### 2021
